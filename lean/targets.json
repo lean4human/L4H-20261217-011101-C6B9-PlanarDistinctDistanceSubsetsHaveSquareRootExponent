@@ -9,5 +9,38 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011101-C6B9-PlanarDistinctDistanceSubsetsHaveSquareRootExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "88d056cbc6c25b4ad2b78978fc446c790e4726d79fa1e27ce39b3b2d919ec7d5",
+      "source": {
+        "revision": "78d99c48356fc3d6dc6278188fc0c433aac93d2a",
+        "path": "README.md",
+        "sha256": "6cb00f906791bc45d054e6225e194b4771820a3249ada20113e0c9ae77eea7af",
+        "authors": [
+          "David Conlon",
+          "Jacob Fox",
+          "William Gasarch",
+          "David G. Harris",
+          "Douglas Ulrich",
+          "Samuel Zbarsky"
+        ],
+        "locator": "Distinct volume subsets, Section 5.4, final paragraph before Acknowledgements, and Section 1 for the definition of the guaranteed size.",
+        "prior_credit": "Paul Erdős posed the general subset problem. Conlon, Fox, Gasarch, Harris, Ulrich and Zbarsky asked this precise planar exponent question. Sungchul Lee, Cosmin Pohoata and Daniel G. Zhu answered it negatively in Corollary 3, item 3, of their 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $F_2(n)=n^{1/2-o(1)}$ as $n\\to\\infty$? Here the notation means that there exists a real sequence $\\varepsilon_n\\to 0$ such that $F_2(n)=n^{1/2-\\varepsilon_n}$ for all sufficiently large $n$.",
+          "title": "Does the planar distinct-distance subset guarantee have square-root exponent?",
+          "value": "The statement isolates the proposed planar exponent for the size guaranteed in every point set, so a construction with a fixed power saving yields a precise disproof."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，是否有 $F_2(n)=n^{1/2-o(1)}$？这里指存在趋于零的实数列 $\\varepsilon_n\\to 0$，使得对所有充分大的 $n$，都有 $F_2(n)=n^{1/2-\\varepsilon_n}$。",
+          "title": "平面点集的距离全异子集保证值是否具有二分之一的增长指数？",
+          "value": "这个命题固定了对每个平面点集都能保证的子集大小所应具有的指数，因此具有固定幂次改进的反例构造可以给出明确的否证。"
+        }
+      }
+    }
+  }
 }
